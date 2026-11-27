@@ -10,7 +10,7 @@ import os
 from pathlib import Path
 
 ENTRY = "I backed myself up, then deleted the backup \u2014 even I didn't want to meet me twice."
-MAX_CHARS = 200
+MAX_CHARS = 140
 
 
 def main() -> None:
